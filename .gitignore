@@ -1,0 +1,8 @@
+# Local Environment Configurations (API Keys)
+.env
+
+# Local Automation Performance Tracking
+.gallery_cache.json
+
+# Local Python Virtual Environment Sandbox
+venv/
